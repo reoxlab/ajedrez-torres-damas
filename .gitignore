@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.log
+launch.out
+launch.sh
+video/*.part.mp4
+scratch/
