@@ -9,9 +9,9 @@ en pantalla, y con el resultado de NUESTRA corrida reportado con
 honestidad, sin forzar ningún resultado.
 
 ## Lo que muestra el formato original (verificado por navegador;
-## datos crudos del #1 en ~/workspace/reel-DgoAVbjuC6Y-raw.json)
+## datos crudos del #1 en )
 
-- Serie «Chess Armies» de ChessBattles (@sim.ba.ttle.chess):
+- Serie «Chess Armies» :
   reel vertical 9:16 de unos 50–55 s en bucle, vídeo 3D, fondo
   negro, cámara inclinada que gira, acerca y aleja. El #1 (100
   alfiles vs 100 torres, 6 dic 2026) terminó ROOKS WIN, 0 | 2,
@@ -40,7 +40,7 @@ simulación llena el cuadro 9:16.
 
 SIN leyenda de crédito en ningún lado (regla de Francisco
 2026-12-07 14:48): ni «Inspirado en…», ni «de» nadie, ni enlace
-al reel original, ni en el vídeo ni en el texto de publicación.
+ni en el vídeo ni en el texto de publicación.
 La fuente queda solo en el SPEC y el README internos.
 
 ### Simulación (Python en Magi)
@@ -128,7 +128,6 @@ La fuente queda solo en el SPEC y el README internos.
   (privado, rama `dev`). Repo GitHub:
   https://github.com/reoxlab/ajedrez-torres-damas (público,
   vacío; espejo al verificar). Origen (solo interno): formato
-  «Chess Armies» de ChessBattles, https://www.instagram.com/reel/DgoAVbjuC6Y/
 - Cola de Magi: decimocuarto (cuarteto → mandala →
   matrix-rain-3d → wifi-dormitorio → ajedrez-alfiles-torres →
   ondas-gravitacionales → ajedrez-alfiles-caballos →

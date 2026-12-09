@@ -46,4 +46,3 @@ El vídeo final se genera en `video/ajedrez-torres-damas-9x16-v100.mp4`. La pist
 
 ## Referencias internas
 
-- Formato de origen: serie «Chess Armies» de ChessBattles ([Instagram](https://www.instagram.com/reel/DgoAVbjuC6Y/)).
