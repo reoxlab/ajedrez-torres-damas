@@ -43,6 +43,3 @@ python3 -m pytest -v
 ```
 
 El vídeo final se genera en `video/ajedrez-torres-damas-9x16-v100.mp4`. La pista de audio se sintetiza algorítmicamente en `audio.py` y se dedica al dominio público bajo CC0 1.0 Universal.
-
-## Referencias internas
-
